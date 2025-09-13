@@ -1,0 +1,198 @@
+/* about.css */
+/* Hero section for the About page */
+.about-hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4)), url('our-story1.jpg') no-repeat center center/cover;
+    min-height: 50vh;
+}
+
+/* Mission Section */
+.mission {
+    padding: 5rem 0;
+    background-color: #f8f9fa;
+}
+
+.mission-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.mission-content h2 {
+    font-size: 2.5rem;
+    color: #8f5e25;
+    margin-bottom: 2rem;
+}
+
+.mission-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+/* Meaning Section */
+.meaning {
+    padding: 5rem 0;
+}
+
+.meaning-content {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+}
+
+.meaning-text {
+    flex: 1;
+}
+
+.meaning-text h2 {
+    font-size: 2rem;
+    color: #8f5e25;
+    margin-bottom: 1.5rem;
+}
+
+.meaning-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.meaning-image {
+    flex: 1;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.meaning-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Team Section */
+.team {
+    padding: 5rem 0;
+    background-color: #f8f9fa;
+}
+
+.team h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #8f5e25;
+    margin-bottom: 3rem;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 2fr));
+    gap: 3rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.team-member {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.team-member:hover {
+    transform: translateY(-5px);
+}
+
+.member-image {
+    height: 550px;
+    overflow: hidden;
+}
+
+.member-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.member-info {
+    padding: 2rem;
+}
+
+.member-info h3 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.role {
+    color: #8f5e25;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+.member-info p {
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+/* Call to Action */
+.about-cta {
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.about-cta h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.about-cta p {
+    max-width: 600px;
+    margin: 0 auto 2.5rem auto;
+    font-size: 1.1rem;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #8f5e25;
+    color: #8f5e25;
+}
+
+.btn-outline:hover {
+    background: #8f5e25;
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .meaning-content {
+        flex-direction: column;
+        gap: 2rem;
+    }
+    
+    .meaning-image {
+        order: -1;
+    }
+    
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn-outline {
+        margin-top: 1rem;
+    }
+}

@@ -1,0 +1,86 @@
+
+.attractions-hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4)), url('66.jpg') no-repeat center center/cover;
+    /* Find a great wide-shot of Monrovia's skyline or a key landmark for this */
+    min-height: 60vh;
+}
+
+/* Attractions List Layout */
+.attractions-list {
+    padding: 5rem 0;
+}
+
+.attraction-item {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 6rem;
+}
+.attraction-item:nth-child(odd) {
+    flex-direction: row-reverse;
+}
+
+.attraction-image {
+    flex: 1;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.attraction-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.5s ease;
+}
+.attraction-image img:hover {
+    transform: scale(1.05);
+}
+
+.attraction-content {
+    flex: 1;
+}
+.attraction-content h2 {
+    font-size: 2rem;
+    color: #8f5e25;
+    margin-bottom: 1rem;
+}
+.attraction-content p {
+    margin-bottom: 1.5rem;
+    font-size: 1.05rem;
+}
+.attraction-details {
+    list-style: none;
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+.attraction-details li {
+    margin-bottom: 0.5rem;
+}
+
+/* Call to Action Section */
+.cta {
+    text-align: center;
+    padding: 4rem 0;
+    background-color: #f8f9fa;
+}
+.cta h2 {
+    margin-bottom: 1rem;
+}
+.cta p {
+    max-width: 600px;
+    margin: 0 auto 2rem auto;
+}
+
+/* Responsive Design: Stack the image and text on mobile */
+@media (max-width: 968px) {
+    .attraction-item,
+    .attraction-item.reverse {
+        flex-direction: column;
+        gap: 2rem;
+    }
+    .attraction-image, .attraction-content {
+        flex: auto;
+        width: 100%;
+    }
+}
